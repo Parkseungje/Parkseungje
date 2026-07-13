@@ -68,21 +68,7 @@ PHP의 레거시 프로젝트에서 겪은 유지보수의 어려움을 극복�
 </td> </tr> </table>
  
 ---
- 
-## 📊 GitHub Stats
- 
-<table> <tr> <td width="50%" align="center">
- 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Parkseungje&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/Parkseungje)
- 
-</td> <td width="50%" align="center">
- 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Parkseungje&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/Parkseungje)
- 
-</td> </tr> </table>
- 
-<div align="center">
- 
+
 ### 💬 Contact Me
  
 [![Blog](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@psj0810)
