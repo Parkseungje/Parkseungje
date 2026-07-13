@@ -74,6 +74,7 @@ PHP의 레거시 프로젝트에서 겪은 유지보수의 어려움을 극복�
 [![Blog](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@psj0810)
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tmdwprpdla@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Parkseungje)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://cover-letter-site-kappa.vercel.app)
 
 **"경험과 학습을 바탕으로 빠르게 성장하는 개발자입니다"**
  
