@@ -13,8 +13,7 @@
 
 I've spent 4+ years building and running web services, including as the only developer on the team. I like code that prevents problems before they happen and stays easy to change.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1f6f8b?style=flat-square&logo=vercel&logoColor=white)](https://cover-letter-site-kappa.vercel.app) [![Blog](https://img.shields.io/badge/Blog-1f6f8b?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@psj0810) [![Email](https://img.shields.io/badge/Email-1f6f8b?style=flat-square&logo=gmail&logoColor=white)](mailto:tmdwprpdla@gmail.com) [![X](https://img.shields.io/badge/X-1f6f8b?style=flat-square&logo=x&logoColor=white)](https://x.com/psjqw_dev)
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f6f8b?style=flat-square&logo=vercel&logoColor=white)](https://cover-letter-site-kappa.vercel.app) [![Blog](https://img.shields.io/badge/Blog-1f6f8b?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@psj0810) [![Email](https://img.shields.io/badge/Email-1f6f8b?style=flat-square&logo=gmail&logoColor=white)](mailto:tmdwprpdla@gmail.com)
 ## Work
 
 | Where | What I did |
