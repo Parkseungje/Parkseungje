@@ -34,7 +34,7 @@ I've spent 4+ years building and running web services, including as the only dev
 
 ## Side project
 
-[Pick2Code](https://github.com/Parkseungje/element-picker), a Chrome extension that helps AI coding agents find the code behind what you click.
+[Pick2Code](https://chromewebstore.google.com/detail/pick2code/cedihekbpdghinhghbcfianehbhalbed?utm_source=github_profile) is a Chrome extension for maintaining live web apps with an AI coding agent. You click what to fix on the real page and paste it into your agent, which uses the page URL, text and HTML to find the code in your repo. It is on the Chrome Web Store, and the [source is on GitHub](https://github.com/Parkseungje/element-picker).
 
 <br>
 
@@ -59,5 +59,9 @@ I've spent 4+ years building and running web services, including as the only dev
 - **두려움 없는 도전:** 1인 개발자로 일하며 운영 서버 배포, 신기술 적용, 타사 API 연동, 장애 대응을 직접 경험했습니다. 새 기술은 철저히 시험한 뒤 적용합니다.
 - **경험을 통한 성장:** PHP 레거시 프로젝트에서 유지보수의 어려움을 겪고 Vue 3와 Spring으로 전환했습니다. 지금은 Spring Boot 기반 프로젝트를 주도하고 있습니다.
 - **끊임없는 학습:** 실무 경험과 꾸준한 학습을 바탕으로 새로운 환경에 빠르게 적응합니다.
+
+### 사이드 프로젝트
+
+[Pick2Code](https://chromewebstore.google.com/detail/pick2code/cedihekbpdghinhghbcfianehbhalbed?hl=ko&utm_source=github_profile)는 이미 운영 중인 웹 서비스를 AI 코딩 도구로 유지보수할 때 쓰는 크롬 익스텐션입니다. 운영 화면에서 고칠 곳을 클릭해 AI에게 붙여넣으면, AI가 페이지 주소와 글자, HTML을 단서로 레포에서 코드를 찾습니다. 크롬 웹스토어에 출시했고 [소스는 GitHub](https://github.com/Parkseungje/element-picker)에 있습니다.
 
 </details>
